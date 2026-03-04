@@ -1,0 +1,74 @@
+{
+  "title": "Butler Calling System",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Butler Calling System Setup",
+        "description": "Configure your butler calling system. You'll set up each room and staff member in the following steps.",
+        "data": {
+          "name": "System Name",
+          "num_rooms": "Number of Rooms",
+          "num_staff": "Number of Staff Members"
+        }
+      },
+      "room": {
+        "title": "Configure Room {current} of {total}",
+        "data": {
+          "room_number": "Room Number (e.g. 401)",
+          "room_name": "Room Name (e.g. Presidential Suite)",
+          "room_type": "Room Type"
+        }
+      },
+      "staff": {
+        "title": "Configure Staff Member {current} of {total}",
+        "description": "Tip: {hint}",
+        "data": {
+          "staff_name": "Full Name (e.g. James Smith)",
+          "staff_id": "Staff ID (e.g. james — used internally)",
+          "staff_device_id": "HA Companion App Device ID",
+          "staff_role": "Role (e.g. butler, housekeeping)"
+        }
+      },
+      "settings": {
+        "title": "System Settings",
+        "data": {
+          "response_timeout": "Request Timeout (minutes)",
+          "auto_escalate": "Auto-escalate timed-out requests",
+          "emergency_priority": "Emergency requests bypass staff availability"
+        }
+      },
+      "confirm": {
+        "title": "Confirm Setup",
+        "description": "**System:** {name}\n\n**Rooms:** {rooms}\n\n**Staff:** {staff}\n\n**Timeout:** {timeout} minutes\n\nClick Submit to complete setup."
+      }
+    },
+    "error": {
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "Butler Calling System is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Update Settings",
+        "data": {
+          "response_timeout": "Request Timeout (minutes)",
+          "auto_escalate": "Auto-escalate timed-out requests",
+          "emergency_priority": "Emergency requests bypass staff availability"
+        }
+      }
+    }
+  },
+  "selector": {
+    "room_type": {
+      "options": {
+        "bedroom": "Bedroom",
+        "living_room": "Living Room",
+        "bathroom": "Bathroom",
+        "suite": "Suite"
+      }
+    }
+  }
+}

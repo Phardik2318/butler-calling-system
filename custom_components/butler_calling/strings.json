@@ -1,0 +1,46 @@
+{
+  "title": "Butler Calling System",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Butler Calling System Setup",
+        "data": {
+          "name": "System Name",
+          "num_rooms": "Number of Rooms",
+          "num_staff": "Number of Staff Members"
+        }
+      },
+      "room": {
+        "title": "Configure Room",
+        "data": {
+          "room_number": "Room Number",
+          "room_name": "Room Name",
+          "room_type": "Room Type"
+        }
+      },
+      "staff": {
+        "title": "Configure Staff Member",
+        "data": {
+          "staff_name": "Full Name",
+          "staff_id": "Staff ID",
+          "staff_device_id": "HA Companion App Device ID",
+          "staff_role": "Role"
+        }
+      },
+      "settings": {
+        "title": "System Settings",
+        "data": {
+          "response_timeout": "Response Timeout (minutes)",
+          "auto_escalate": "Auto-escalate on timeout",
+          "emergency_priority": "Emergency priority override"
+        }
+      },
+      "confirm": {
+        "title": "Confirm Setup"
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "domain": "butler_calling",
+  "name": "Butler Calling System",
+  "version": "1.0.0",
+  "documentation": "https://github.com/yourusername/butler-calling-system",
+  "issue_tracker": "https://github.com/yourusername/butler-calling-system/issues",
+  "dependencies": [],
+  "codeowners": ["@yourusername"],
+  "requirements": [],
+  "iot_class": "local_push",
+  "config_flow": true,
+  "integration_type": "service"
+}
